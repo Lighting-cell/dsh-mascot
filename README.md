@@ -1,4 +1,5 @@
 # dsh-mascot
+<<<<<<< HEAD
 
 English | [中文](README.zh.md)
 
@@ -49,3 +50,6 @@ Before publishing, replace `<owner>` in this README and in `SUBMISSION.md` with 
 ## Storage
 
 Mascot preferences and the latest 40 displayed messages stay in browser storage under `dsh.ui.mascot.v3`. Model conversations are ordinary durable DSH Sessions and follow the deployment's Session persistence configuration.
+=======
+Carlotta
+>>>>>>> 437d21ea63de672e75837e0a2d695437f7dd1936
