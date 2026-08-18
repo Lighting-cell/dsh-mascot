@@ -1,0 +1,5 @@
+# Bundle patch for the dsh-mascot plugin. Install with:
+# dsh plugin --profile web add link:<plugin path>
+- insert:
+    - id: mascot
+      name: 'dsh-mascot'
